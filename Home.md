@@ -4,6 +4,8 @@
 
 [Secret Messenger](https://www.secret.me/) is an open source messaging application for Apple and Android devices focused on Privacy and Security with full OMEMO End-to-End encryption support.
 
-[https://www.secret.me](https://www.secret.me/)
+![Secret Messenger](https://repository-images.githubusercontent.com/461005955/b5d5ecd5-6b51-4452-8559-33e2f0834c74)
 
-### [FAQ](https://github.com/Secret-Messenger-App/Secret-iOS/wiki/FAQ)
+## Useful links:
+
+### [Secret Messenger FAQ](https://github.com/Secret-Messenger-App/Secret-iOS/wiki/FAQ)
