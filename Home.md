@@ -8,4 +8,6 @@
 
 ## Useful links:
 
+### [Secret Messenger Website](https://www.secret.me/)
+### [Secret Messenger Twitter](https://twitter.com/secretmsgapp)
 ### [Secret Messenger FAQ](https://github.com/Secret-Messenger-App/Secret-iOS/wiki/FAQ)
