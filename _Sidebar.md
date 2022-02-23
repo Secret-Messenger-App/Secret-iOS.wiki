@@ -1,0 +1,3 @@
+- [Secret Messenger Website](https://www.secret.me/)
+- [Secret Messenger Twitter](https://twitter.com/secretmsgapp)
+- [Secret Messenger FAQ](https://www.secret.me/faq.html)
